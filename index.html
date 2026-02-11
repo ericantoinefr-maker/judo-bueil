@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Judo Club de Bueil</title>
+    <link rel="manifest" href="manifest.json">
+    <style>
+        body { 
+            font-family: 'Segoe UI', Roboto, sans-serif; 
+            text-align: center; 
+            background: #f0f2f5; 
+            padding: 20px; 
+            margin: 0; 
+        }
+        
+        /* En-tête du Club */
+        .header-club {
+            background: white;
+            padding: 25px 15px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+        .logo-img {
+            width: 120px;
+            height: auto;
+            margin-bottom: 15px;
+        }
+        h1 { color: #333; margin: 5px 0; font-size: 1.8em; }
+        h2 { color: #666; margin: 0; font-size: 1.1em; font-weight: normal; }
+
+        /* Style du menu */
+        .menu-title { 
+            color: #555; 
+            margin-top: 30px; 
+            margin-bottom: 15px; 
+            font-weight: bold; 
+            text-transform: uppercase;
+            font-size: 0.9em;
+            letter-spacing: 1px;
+        }
+        
+        .menu { display: flex; flex-direction: column; gap: 12px; }
+        
+        .btn { 
+            padding: 22px; 
+            border-radius: 12px; 
+            font-weight: bold; 
+            font-size: 18px; 
+            color: black; 
+            text-decoration: none; 
+            display: block; 
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+            transition: transform 0.1s; 
+            border: none;
+        }
+        
+        .btn:active { transform: scale(0.98); } 
+        
+        /* Couleurs des ceintures */
+        .jaune { background: #ffff00; border-left: 10px solid #e6e600; }
+        .orange { background: #ffa500; border-left: 10px solid #cc8400; color: white; }
+        .verte { background: #4caf50; border-left: 10px solid #388e3c; color: white; }
+        .bleue { background: #1976d2; border-left: 10px solid #0d47a1; color: white; }
+
+        /* Section Culture Judo */
+        .culture-row {
+            display: flex;
+            gap: 10px;
+            margin-top: 5px;
+        }
+        .btn-culture {
+            flex: 1;
+            padding: 15px 5px;
+            border-radius: 10px;
+            font-size: 14px;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .bg-dark { background: #333; }
+        .bg-red { background: #d32f2f; }
+    </style>
+</head>
+<body>
+
+    <div class="header-club">
+        <img src="images/logo-bueil.png" alt="Logo Judo Club Bueil" class="logo-img">
+        <h1>Judo Club de Bueil</h1>
+        <h2>Révision des Grades</h2>
+    </div>
+
+    <p class="menu-title">Programme par ceinture</p>
+    <div class="menu">
+        <a href="jaune.html" class="btn jaune">🥋 Ceinture Jaune</a>
+        <a href="orange.html" class="btn orange">🥋 Ceinture Orange</a>
+        <a href="verte.html" class="btn verte">🥋 Ceinture Verte</a>
+        <a href="bleue.html" class="btn bleue">🥋 Ceinture Bleue</a>
+    </div>
+
+    <p class="menu-title">Culture Judo</p>
+    <div class="culture-row">
+        <a href="lexique.html" class="btn-culture bg-dark">📖 Lexique</a>
+        <a href="code-moral.html" class="btn-culture bg-red">📜 Code Moral</a>
+    </div>
+
+    <footer style="margin-top: 40px; color: #aaa; font-size: 12px; padding-bottom: 20px;">
+        © 2026 Judo Club de Bueil
+    </footer>
+
+</body>
+</html>
